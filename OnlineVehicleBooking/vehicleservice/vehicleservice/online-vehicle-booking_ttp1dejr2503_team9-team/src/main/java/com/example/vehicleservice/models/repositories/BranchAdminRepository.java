@@ -1,0 +1,17 @@
+package com.example.vehicleservice.models.repositories;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.stereotype.Repository;
+
+import com.example.vehicleservice.models.pojos.BranchAdmin;
+@Repository
+public interface BranchAdminRepository extends JpaRepository<BranchAdmin, String> { 
+	Optional<BranchAdmin> findByLocation(String location);
+	@Query("SELECT b.location FROM BranchAdmin b")
+List<String> findAllLocations();
+	Optional<BranchAdmin> findByUser_UserId(String userId);
+}

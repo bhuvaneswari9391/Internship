@@ -1,0 +1,15 @@
+
+.quick-action {
+  cursor: pointer;
+  border: 2px solid #af5c43 !important;
+  color: #af5c43 !important;
+  background-color: transparent;
+  transition: all 0.3s ease-in-out;
+  border-radius: 12px; /* optional: rounded corners */
+}
+
+.quick-action:hover {
+  background-color: #af5c43 !important;
+  color: #fff !important;
+  transform: translateY(-3px);
+}

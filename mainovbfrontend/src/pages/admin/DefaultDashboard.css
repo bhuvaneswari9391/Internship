@@ -1,0 +1,24 @@
+/* Custom Dashboard Buttons */
+.dashboard-btn {
+  border-color: #af5c43 !important;
+  color: #af5c43 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+}
+
+.dashboard-btn:hover {
+  background-color: #af5c43 !important;
+  color: #fff !important;
+}
+
+.dashboard-btn:focus {
+  box-shadow: 0 0 0 0.25rem rgba(175, 92, 67, 0.5) !important;
+  outline: none !important;
+}
+
+.dashboard-btn:active {
+  background-color: #af5c43 !important;
+  border-color: #af5c43 !important;
+  color: #fff !important;
+}

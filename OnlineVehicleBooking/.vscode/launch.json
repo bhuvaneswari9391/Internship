@@ -1,0 +1,42 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ApiGatewayApplication",
+            "request": "launch",
+            "mainClass": "com.API_gateway.API_gateway.ApiGatewayApplication",
+            "projectName": "API-gateway"
+        },
+        {
+            "type": "java",
+            "name": "DiscoveryserverApplication",
+            "request": "launch",
+            "mainClass": "com.discover_server.discoveryserver.DiscoveryserverApplication",
+            "projectName": "discoveryserver"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "userservice",
+            "request": "launch",
+            "mainClass": "com.example.online_vehicle_booking_system.userservice",
+            "projectName": "online_vehicle_booking_system"
+        },
+        {
+            "type": "java",
+            "name": "vehicleservice",
+            "request": "launch",
+            "mainClass": "com.example.vehicleservice.vehicleservice",
+            "projectName": "vehicleservice"
+        }
+    ]
+}
